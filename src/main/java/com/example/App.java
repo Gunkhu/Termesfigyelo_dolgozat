@@ -22,7 +22,14 @@ public class App extends Application {
         stage.show();
     }
 
-    static void setRoot(String fxml) throws IOException {
+    static void setRoot(String fxml){
+        try {
+           trysetRoot(fxml);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+    static void trysetRoot(String fxml) throws IOException {
         scene.setRoot(loadFXML(fxml));
     }
 
