@@ -30,10 +30,11 @@ public class Storage {
     File file = new File("termes.txt");
     try(Scanner sc = new Scanner(file)){
         sc.nextLine();
-        while(sc.hasNext()){
-            String line = "";
+        while(sc.hasNextLine()){
+            String line = sc.nextLine();
             String[] parts = line.split(":");
             Termes termes = new Termes();
+            termes.setId(Integer.parseInt(parts[0]));
             termes.setName(parts[1]);
             termes.setVineyard(parts[2]);
             termes.setHarvest(Integer.parseInt(parts[3]));
