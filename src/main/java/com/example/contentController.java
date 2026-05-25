@@ -1,3 +1,12 @@
+/*
+* File: contentController.java
+* Author: Csorba Péter
+* Copyright: 2026, Csorba Péter
+* Group: Szoft I/N
+* Date: 2026-05-25
+* Github: https://github.com/Gunkhu
+* Licenc: MIT
+*/
 package com.example;
 
 import java.time.LocalDate;
